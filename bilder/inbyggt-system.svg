@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" font-family="Arial, Helvetica, sans-serif">
+  <rect width="760" height="240" fill="#ffffff"/>
+  <defs>
+    <marker id="pil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
+    </marker>
+  </defs>
+
+  <text x="380" y="32" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">Så fungerar ett inbyggt system</text>
+
+  <!-- Indata -->
+  <rect x="30" y="70" width="180" height="100" rx="12" fill="#e3f2fd" stroke="#1e88e5" stroke-width="2"/>
+  <text x="120" y="105" text-anchor="middle" font-size="18" font-weight="bold" fill="#0d47a1">1. Sensor</text>
+  <text x="120" y="130" text-anchor="middle" font-size="14" fill="#333">känner av omvärlden</text>
+  <text x="120" y="150" text-anchor="middle" font-size="13" fill="#555">(ljus, temp, avstånd)</text>
+
+  <!-- Bearbetning -->
+  <rect x="290" y="70" width="180" height="100" rx="12" fill="#fff3e0" stroke="#fb8c00" stroke-width="2"/>
+  <text x="380" y="105" text-anchor="middle" font-size="18" font-weight="bold" fill="#e65100">2. Mikroprocessor</text>
+  <text x="380" y="130" text-anchor="middle" font-size="14" fill="#333">tänker och bestämmer</text>
+  <text x="380" y="150" text-anchor="middle" font-size="13" fill="#555">(kör din kod)</text>
+
+  <!-- Utdata -->
+  <rect x="550" y="70" width="180" height="100" rx="12" fill="#e8f5e9" stroke="#43a047" stroke-width="2"/>
+  <text x="640" y="105" text-anchor="middle" font-size="18" font-weight="bold" fill="#1b5e20">3. Utgång</text>
+  <text x="640" y="130" text-anchor="middle" font-size="14" fill="#333">gör något</text>
+  <text x="640" y="150" text-anchor="middle" font-size="13" fill="#555">(lampa, motor, ljud)</text>
+
+  <line x1="212" y1="120" x2="286" y2="120" stroke="#333" stroke-width="2.5" marker-end="url(#pil)"/>
+  <line x1="472" y1="120" x2="546" y2="120" stroke="#333" stroke-width="2.5" marker-end="url(#pil)"/>
+
+  <text x="380" y="210" text-anchor="middle" font-size="14" fill="#444">Exempel: det blir mörkt → processorn märker det → lampan tänds</text>
+</svg>
