@@ -11,6 +11,10 @@ Ett inbyggt system är en liten dator som sitter inuti en sak, till exempel en m
 - Bearbetar data och utför instruktioner.
 - Styr olika operationer i ett system.
 
+![Arduino Mega](bilder/arduino-mega.jpg)
+
+Det svarta chippet i mitten av kortet är hjärnan som kör koden.
+
 Den läser koden man skriver och gör det som står i den.
 
 ## Sensor
